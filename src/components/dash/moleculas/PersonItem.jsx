@@ -26,13 +26,13 @@ export default function PersonItem({ person, onRemove }) {
 
     const getTypeImage = (type) => {
         const images = {
-            'Fuego': '/public/imagenes/typofuego.png',
-            'Planta': '/public/imagenes/typoplanta.png',
-            'Psíquico': '/public/imagenes/typopsico.png',
-            'Agua': '/public/imagenes/typoagua.png',
-            'Electrico': '/public/imagenes/typoelectrico.png'
+            'Fuego': '/imagenes/typofuego.png',
+            'Planta': '/imagenes/typoplanta.png',
+            'Psíquico': '/imagenes/typopsico.png',
+            'Agua': '/imagenes/typoagua.png',
+            'Electrico': '/imagenes/typoelectrico.png'
         };
-        return images[type] || '/public/imagenes/otro.png';
+        return images[type] || '/imagenes/otro.png';
     };
 
     return (

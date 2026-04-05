@@ -6,7 +6,7 @@ import Button from "../atoms/Button";
 export default function AddPersonForm({ onAdd, types }) {
     const [formData, setFormData] = useState({
         name: "",
-        type: types[0], // Primer tipo por defecto
+        type: types[0], 
         phone: "",
         email: ""
     });
