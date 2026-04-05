@@ -1,0 +1,172 @@
+
+
+.dashboard {
+    max-width: 600px;
+    margin: 2rem auto;
+    padding: 20px;
+    background: linear-gradient(to bottom, #d225fd, #6706de);
+    border-radius: 10px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+
+.title {
+    text-align: center;
+    color: #04090f;
+    font-size: 2rem;
+    margin-bottom: 1.5rem;
+}
+
+
+.add-task-form {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 2rem;
+}
+
+.add-task-form .input {
+    flex: 1;
+    padding: 12px;
+    border: 2px solid #63065c;
+    border-radius: 6px;
+    font-size: 1rem;
+    transition: border-color 0.3s;
+}
+
+.add-task-form .input:focus {
+    outline: none;
+    border-color: #45008f;
+}
+
+
+.filter-buttons {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 1.5rem;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.btn {
+    padding: 10px 15px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 0.95rem;
+    font-weight: 500;
+    transition: all 0.3s;
+    
+}
+
+.btn--primary {
+    background: #36362e;
+    color: white;
+}
+
+.btn--primary:hover {
+    background: #d80c94;
+    transform: translateY(-2px);
+}
+
+.btn--secondary {
+    background: #e0e0e0;
+    color: #333;
+}
+
+.btn--secondary:hover {
+    background: #d0d0d0;
+}
+
+.btn--danger {
+    background: #fd0000;
+    color: white;
+    padding: 6px 10px;
+    font-size: 0.9rem;
+}
+
+.btn--danger:hover {
+    background: #c0392b;
+}
+
+
+.task-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.task-item {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 15px;
+    margin-bottom: 10px;
+    background: rgb(218, 116, 251);
+    border-left: 4px solid #2b0488;
+    border-radius: 6px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+    transition: all 0.3s;
+}
+
+.task-item:hover {
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+
+.task-checkbox {
+    width: 20px;
+    height: 20px;
+    cursor: pointer;
+    accent-color: #1b0139;
+}
+
+.task-text {
+    flex: 1;
+    font-size: 1rem;
+    color: #f4f9ff;
+    word-break: break-word;
+}
+
+.task-text.completed {
+    text-decoration: line-through;
+    color: #95a5a6;
+    opacity: 0.6;
+}
+
+.empty-message {
+    text-align: center;
+    padding: 3rem 1rem;
+    color: #95a5a6;
+    font-size: 1.2rem;
+    background: #ecf0f1;
+    border-radius: 6px;
+    border: 2px solid #bdc3c7;
+}
+
+.empty-message p {
+    margin: 0;
+}
+
+
+@media (max-width: 600px) {
+    .dashboard {
+        margin: 1rem;
+        padding: 15px;
+    }
+
+    .add-task-form {
+        flex-direction: column;
+    }
+
+    .filter-buttons {
+        gap: 5px;
+    }
+
+    .btn {
+        flex: 1;
+    }
+
+    .title {
+        font-size: 1.5rem;
+    }
+}

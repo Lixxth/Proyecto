@@ -1,0 +1,42 @@
+.timer-container {
+    background-color: #1a1a1a;
+    color: #f0fc0e; 
+    padding: 30px;
+    border-radius: 20px;
+    text-align: center;
+    width: 300px;
+    margin: 20px auto;
+}
+
+.gato-animado {
+    width: 80px;
+    animation: saltar 0.5s infinite alternate ease-in-out;
+}
+
+.gato-quieto {
+    width: 80px;
+    filter: grayscale(100%); 
+}
+
+@keyframes saltar {
+    from { transform: translateY(0); }
+    to { transform: translateY(-15px); }
+}
+
+.timer-display {
+    font-size: 4rem;
+    margin: 20px 0;
+}
+
+.controles button {
+    padding: 10px 15px;
+    margin: 5px;
+    cursor: pointer;
+    border: none;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+.btn-start { background-color: #2ecc71; color: white; }
+.btn-stop { background-color: #e67e22; color: white; }
+.btn-reset { background-color: #e74c3c; color: white; }

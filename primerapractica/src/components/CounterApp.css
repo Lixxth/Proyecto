@@ -1,0 +1,40 @@
+
+.positivo { color: #85f0b1; font-weight: bold; }
+.negativo { color: #e74c3c; font-weight: bold; }
+.cero { color: #95a5a6; font-style: italic; }
+
+.botones-principales button {
+    padding: 10px 20px;
+    margin: 5px;
+    cursor: pointer;
+    border: none;
+    border-radius: 5px;
+    font-weight: bold;
+    transition: transform 0.1s;
+}
+
+.btn-sumar { background-color: #4CAF50; color: white; }
+.btn-restar { background-color: #f44336; color: white; }
+.btn-reset { background-color: #7f8c8d; color: white; }
+
+.input-section {
+    margin-top: 30px;
+    border-top: 1px solid #ddd;
+    padding-top: 20px;
+}
+
+.input-inicial {
+    padding: 8px;
+    width: 80px;
+    margin-right: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+.input-section button {
+    padding: 8px 16px;
+    background-color: #3498db;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
