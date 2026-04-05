@@ -6,20 +6,17 @@ import Button from "../atoms/Button";
 import "../PersonManager.css";
 
 export default function PersonManager() {
-  // Estado de personas con id, nombre, tipo, teléfono y email
   const [persons, setPersons] = useState([
     {id: 1, name: 'María García', type: 'Fuego', phone: '555-0123', email: 'maria@email.com'},
     {id: 2, name: 'Carlos López', type: 'Planta', phone: '555-0456', email: 'carlos@email.com'},
     {id: 3, name: 'Prof. Martínez', type: 'Psíquico', phone: '555-0789', email: 'prof@email.com'}
   ]);
 
-  // Estado del filtro (todos, familia, amigos, escuela, trabajo)
   const [filter, setFilter] = useState('todos');
 
-  // Tipos disponibles
+  // Tipos disponibles obvio los typos
   const types = ['Fuego', 'Planta', 'Psíquico', 'Agua', 'Electrico'];
 
-  // Agregar nueva persona
   const addPerson = (personData) => {
     const newPerson = {
       id: Date.now(),
@@ -28,18 +25,15 @@ export default function PersonManager() {
     setPersons((prev) => [...prev, newPerson]);
   };
 
-  // Eliminar persona
   const removePerson = (id) => {
     setPersons((prev) => prev.filter((p) => p.id !== id));
   };
 
-  // Filtrar personas según el filtro seleccionado
   const filteredPersons = persons.filter((p) => {
     if (filter === 'todos') return true;
     return p.type === filter;
   });
 
-  // Contar personas por tipo
   const getCount = (type) => {
     if (type === 'todos') return persons.length;
     return persons.filter(p => p.type === type).length;
@@ -49,10 +43,8 @@ export default function PersonManager() {
     <div className="person-manager">
       <Title> Agregar Entrenador</Title>
 
-      {/* Formulario para agregar personas */}
       <AddPersonForm onAdd={addPerson} types={types} />
 
-      {/* Botones de filtro */}
       <div className="filter-buttons">
         <Button
           onClick={() => setFilter('todos')}
@@ -71,7 +63,6 @@ export default function PersonManager() {
         ))}
       </div>
 
-      {/* Lista de personas */}
       <PersonList
         persons={filteredPersons}
         onRemove={removePerson}

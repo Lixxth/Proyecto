@@ -1,8 +1,7 @@
 import Button from "../atoms/Button";
 
-// Componente individual de una persona (estilo Pokédex)
+// Componente individual de una persona
 export default function PersonItem({ person, onRemove }) {
-    // Función para obtener el emoji según el tipo
     const getTypeEmoji = (type) => {
         const emojis = {
             'Fuego': '',
@@ -14,7 +13,6 @@ export default function PersonItem({ person, onRemove }) {
         return emojis[type] || '';
     };
 
-    // Función para obtener el color según el tipo
     const getTypeColor = (type) => {
         const colors = {
             'Fuego': '#DE1F1F',
@@ -26,7 +24,6 @@ export default function PersonItem({ person, onRemove }) {
         return colors[type] || '#95a5a6';
     };
 
-    // Función para obtener ruta de imagen del tipo
     const getTypeImage = (type) => {
         const images = {
             'Fuego': '/public/imagenes/typofuego.png',
@@ -40,7 +37,7 @@ export default function PersonItem({ person, onRemove }) {
 
     return (
         <li className="person-item">
-            {/* Avatar con emoji (estilo Pokémon) */}
+            {/* Avatar */}
             <div
                 className="person-avatar"
                 style={{ backgroundColor: getTypeColor(person.type) }}
